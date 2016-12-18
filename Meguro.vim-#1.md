@@ -9,7 +9,7 @@
 
 ## 参加者の声
 
-- [thinca](https://twitter.com/thinca): [Vim 8.0 Advent Calendar](http://qiita.com/advent-calendar/2016/vim8) の執筆をしました。
+- [thinca](https://twitter.com/thinca): [Vim 8.0 Advent Calendar](http://qiita.com/advent-calendar/2016/vim8) の執筆をしました。初回でドキドキだったけど無事終わって良かった！
 
 ## KPT
 
