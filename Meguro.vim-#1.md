@@ -10,6 +10,7 @@
 ## 参加者の声
 
 - [thinca](https://twitter.com/thinca): [Vim 8.0 Advent Calendar](http://qiita.com/advent-calendar/2016/vim8) の執筆をしました。初回でドキドキだったけど無事終わって良かった！
+- [ryunix](https://twitter.com/ryunix): 祝 Meguro.vim 発足!! 床でゴロゴロ出来たり、ソファでゴロゴロしたりいい環境だった... 今回は交流メインで行こうと決めていたので色々会話出来てよかった。ランチ会も継続してやっていきたい。
 
 ## KPT
 
@@ -17,6 +18,7 @@
 
 - 全員時間通りに集合！
 - 作業しつつ、交流も割とできたように思う
+- ランチ会をやる
 - ...
 
 ### Problem
